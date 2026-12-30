@@ -1,0 +1,2 @@
+# winsafy-downloads
+Download APk
